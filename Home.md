@@ -6,7 +6,6 @@ help -> zeigt alle möglichen befehle
 mkdir -> make directory -> ordner erstellen
 dir -> directory -> zeigt den ordner inhalt an
 cd -> change directory -> verzeichnis wechseln
-
 copy con "filename" -> .txt File erstellen
 del "filename" -> File löschen
 type filename -> File Inhalt anzeigen lassen
